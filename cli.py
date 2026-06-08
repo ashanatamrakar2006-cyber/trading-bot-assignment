@@ -19,4 +19,9 @@ def main():
         print("Error:", e)
 
 if __name__ == "__main__":
+    # --- Agent Decision Engine (Integration Point) ---
+    # Currently, the agent executes orders based on CLI inputs.
+    # The architecture is prepared to inject an 'AI-Decision-Module' 
+    # that can replace user inputs with real-time analysis (e.g., Sentiment/ML).
+    # --------------------------------------------------
     main()

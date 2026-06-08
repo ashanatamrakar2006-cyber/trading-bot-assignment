@@ -3,5 +3,5 @@ def place_order(client, symbol, side, order_type, qty, price=None):
     if order_type == 'LIMIT':
         params.update({'price': price, 'timeInForce': 'GTC'})
     
-    # Futures order place karna
+    # Futures order place
     return client.futures_create_order(**params)
